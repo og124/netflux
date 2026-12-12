@@ -2,6 +2,8 @@ module github.com/og124/netflux
 
 go 1.27.0
 
+toolchain go1.27.5
+
 require (
 	github.com/openconfig/gnmi v0.14.1
 	google.golang.org/grpc v1.85.0
