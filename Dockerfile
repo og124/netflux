@@ -6,7 +6,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -trimpath -ldflags='-s -w' -o /netflux ./cmd/netflux
 
 # git: for the desired-state checkout and drift branches.
-FROM alpine:3.22
+FROM alpine:3.25
 RUN apk add --no-cache git ca-certificates && adduser -D -u 10001 netflux
 COPY --from=build /netflux /usr/local/bin/netflux
 USER netflux
